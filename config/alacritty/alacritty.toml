@@ -1,5 +1,6 @@
 [general]
-import = [ "~/.config/alacritty/base24-tomorrow-night.toml" ]
+import = [ "~/.config/alacritty/base24-tomorrow-night.toml"
+         , "~/.config/alacritty/user.toml" ]
 
 [env]
 TERM = "xterm-256color"
