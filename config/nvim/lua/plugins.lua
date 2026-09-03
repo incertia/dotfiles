@@ -9,10 +9,10 @@ vim.pack.add({
   -- treesitter
   'https://github.com/nvim-treesitter/nvim-treesitter',
   'https://github.com/nvim-treesitter/nvim-treesitter-textobjects',
-  'https://github.com/nvim-treesitter/nvim-treesitter-context',
+  -- 'https://github.com/nvim-treesitter/nvim-treesitter-context',
 
   -- matchup for better matching like quotes ""
-  'https://github.com/andymass/vim-matchup',
+  --'https://github.com/andymass/vim-matchup',
 
   'https://github.com/rachartier/tiny-code-action.nvim',
 
@@ -22,6 +22,6 @@ vim.pack.add({
   'https://github.com/hrsh7th/nvim-cmp',
 
   -- language support
-  'https://github.com/Julian/lean.nvim',
-  'https://github.com/ziglang/zig.vim',
+  -- 'https://github.com/Julian/lean.nvim',
+  -- 'https://github.com/ziglang/zig.vim',
 })
