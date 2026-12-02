@@ -8,18 +8,14 @@ vim.lsp.enable('ty')
 vim.lsp.enable('vtsls')
 vim.lsp.enable('zls')
 
-success, lean = pcall(require, 'lean')
-if success == true then
-  lean.setup({
-    mappings = false,
-    lsp = {
-      hover = false,
-    },
+vim.g.lean_config = {
+  mappings = false,
+  lsp = {
     init_options = {
       editDelay = 50,
     },
-  })
-end
+  },
+}
 
 vim.api.nvim_create_autocmd('LspAttach', {
   group = vim.api.nvim_create_augroup('my.lsp', {}),
