@@ -17,7 +17,6 @@ import XMonad.Hooks.DynamicLog
 import XMonad.Hooks.ManageDocks
 import XMonad.Hooks.ManageHelpers
 import XMonad.Layout.BinarySpacePartition
-import XMonad.Layout.EqualSpacing
 import XMonad.Layout.NoBorders
 import XMonad.Layout.PerWorkspace
 import XMonad.Layout.Spacing
@@ -58,7 +57,8 @@ myManageHook =
 
 myLayoutHook = smartBorders myDefaultLayout
  where
-  myDefaultLayout = emptyBSP ||| noBorders Full
+  myBSP = spacingRaw True (Border 0 0 0 0) True (Border 2 2 2 2) True emptyBSP
+  myDefaultLayout = smartBorders $ myBSP ||| noBorders Full
 
 -- workspaces
 myWorkspaces =
@@ -142,14 +142,14 @@ main = do
       ]
    where
     bspBindings =
-      [ ((myModMask .|. shiftMask, xK_l), sendMessage $ ExpandTowardsDelta delta R)
-      , ((myModMask .|. shiftMask, xK_h), sendMessage $ ExpandTowardsDelta delta L)
-      , ((myModMask .|. shiftMask, xK_j), sendMessage $ ExpandTowardsDelta delta D)
-      , ((myModMask .|. shiftMask, xK_k), sendMessage $ ExpandTowardsDelta delta U)
-      , ((myModMask .|. controlMask .|. shiftMask, xK_l), sendMessage $ ShrinkFromDelta delta R)
-      , ((myModMask .|. controlMask .|. shiftMask, xK_h), sendMessage $ ShrinkFromDelta delta L)
-      , ((myModMask .|. controlMask .|. shiftMask, xK_j), sendMessage $ ShrinkFromDelta delta D)
-      , ((myModMask .|. controlMask .|. shiftMask, xK_k), sendMessage $ ShrinkFromDelta delta U)
+      [ ((myModMask .|. shiftMask, xK_l), sendMessage $ ExpandTowards R)
+      , ((myModMask .|. shiftMask, xK_h), sendMessage $ ExpandTowards L)
+      , ((myModMask .|. shiftMask, xK_j), sendMessage $ ExpandTowards D)
+      , ((myModMask .|. shiftMask, xK_k), sendMessage $ ExpandTowards U)
+      , ((myModMask .|. controlMask .|. shiftMask, xK_l), sendMessage $ ShrinkFrom R)
+      , ((myModMask .|. controlMask .|. shiftMask, xK_h), sendMessage $ ShrinkFrom L)
+      , ((myModMask .|. controlMask .|. shiftMask, xK_j), sendMessage $ ShrinkFrom D)
+      , ((myModMask .|. controlMask .|. shiftMask, xK_k), sendMessage $ ShrinkFrom U)
       , ((myModMask, xK_r), sendMessage Rotate)
       , ((myModMask, xK_s), sendMessage Swap)
       , ((myModMask, xK_n), sendMessage FocusParent)
@@ -162,7 +162,6 @@ main = do
       , ((myModMask, xK_j), windowGo D False)
       , ((myModMask, xK_k), windowGo U False)
       ]
-    delta = 0.002
 
     printScreenBindings =
       [ ((0, xK_Print), maimCommand ["-i", "root"]) -- use PrintScr to scrot the entire screen
