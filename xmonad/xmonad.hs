@@ -57,7 +57,7 @@ myManageHook =
 
 myLayoutHook = smartBorders myDefaultLayout
  where
-  myBSP = spacingRaw True (Border 0 0 0 0) True (Border 2 2 2 2) True emptyBSP
+  myBSP = spacingRaw True (Border 0 0 0 0) True (Border 1 1 1 1) True emptyBSP
   myDefaultLayout = smartBorders $ myBSP ||| noBorders Full
 
 -- workspaces
@@ -141,15 +141,16 @@ main = do
       , miscBindings
       ]
    where
+    delta = 0.002
     bspBindings =
-      [ ((myModMask .|. shiftMask, xK_l), sendMessage $ ExpandTowards R)
-      , ((myModMask .|. shiftMask, xK_h), sendMessage $ ExpandTowards L)
-      , ((myModMask .|. shiftMask, xK_j), sendMessage $ ExpandTowards D)
-      , ((myModMask .|. shiftMask, xK_k), sendMessage $ ExpandTowards U)
-      , ((myModMask .|. controlMask .|. shiftMask, xK_l), sendMessage $ ShrinkFrom R)
-      , ((myModMask .|. controlMask .|. shiftMask, xK_h), sendMessage $ ShrinkFrom L)
-      , ((myModMask .|. controlMask .|. shiftMask, xK_j), sendMessage $ ShrinkFrom D)
-      , ((myModMask .|. controlMask .|. shiftMask, xK_k), sendMessage $ ShrinkFrom U)
+      [ ((myModMask .|. shiftMask, xK_l), sendMessage $ ExpandTowardsBy R delta)
+      , ((myModMask .|. shiftMask, xK_h), sendMessage $ ExpandTowardsBy L delta)
+      , ((myModMask .|. shiftMask, xK_j), sendMessage $ ExpandTowardsBy D delta)
+      , ((myModMask .|. shiftMask, xK_k), sendMessage $ ExpandTowardsBy U delta)
+      , ((myModMask .|. controlMask .|. shiftMask, xK_l), sendMessage $ ShrinkFromBy R delta)
+      , ((myModMask .|. controlMask .|. shiftMask, xK_h), sendMessage $ ShrinkFromBy L delta)
+      , ((myModMask .|. controlMask .|. shiftMask, xK_j), sendMessage $ ShrinkFromBy D delta)
+      , ((myModMask .|. controlMask .|. shiftMask, xK_k), sendMessage $ ShrinkFromBy U delta)
       , ((myModMask, xK_r), sendMessage Rotate)
       , ((myModMask, xK_s), sendMessage Swap)
       , ((myModMask, xK_n), sendMessage FocusParent)
