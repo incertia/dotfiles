@@ -73,8 +73,8 @@ vim.api.nvim_create_autocmd('FileType', {
   end,
 })
 
-local context = require('treesitter-context')
-context.setup({
-  multiline_threshold=8,
-  trim_scope = 'inner',
-})
+-- local context = require('treesitter-context')
+-- context.setup({
+--   multiline_threshold=8,
+--   trim_scope = 'inner',
+-- })
