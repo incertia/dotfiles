@@ -1,9 +1,3 @@
-[submodule "xmonad/BinarySpacePartition"]
-	path = xmonad/BinarySpacePartition
-	url = https://github.com/incertia/BinarySpacePartition.git
-[submodule "xmonad/xmonad-equalspacing"]
-	path = xmonad/xmonad-equalspacing
-	url = https://github.com/incertia/xmonad-equalspacing.git
 [submodule "vim/vim-plug"]
 	path = vim/vim-plug
   branch = master
