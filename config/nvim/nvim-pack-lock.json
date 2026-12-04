@@ -9,15 +9,15 @@
       "src": "https://github.com/hrsh7th/cmp-nvim-lsp"
     },
     "fzf-lua": {
-      "rev": "fea9eedc6894c44d44cbb772a5cd11c93b82d7a1",
+      "rev": "532d463f5c83595192fe740572d8fd6902b2217a",
       "src": "https://github.com/ibhagwan/fzf-lua"
     },
     "lean.nvim": {
-      "rev": "8c7ea37917ac4c061a4d6a6fcefa68a42b1e150b",
+      "rev": "2fe68d0779d5d25baef7d85901860664b22b726d",
       "src": "https://github.com/Julian/lean.nvim"
     },
     "nvim-cmp": {
-      "rev": "a1d504892f2bc56c2e79b65c6faded2fd21f3eca",
+      "rev": "2ffe79f1f021def8dd1fcd81deb16f1bb0d989f3",
       "src": "https://github.com/hrsh7th/nvim-cmp"
     },
     "nvim-treesitter": {
@@ -33,11 +33,11 @@
       "src": "https://github.com/nvim-treesitter/nvim-treesitter-textobjects"
     },
     "nvim-web-devicons": {
-      "rev": "0d7d35fa946837b8738b17c18d1faa1ac351e7f9",
+      "rev": "dad71387de386a946b123079d0e53f23028f3abd",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "tinted-nvim": {
-      "rev": "c0fca5c6123e2f6fb4db9a433cd01f2ce8085a57",
+      "rev": "f72f46057151de65ece4c280f67db84c63d64c76",
       "src": "https://github.com/tinted-theming/tinted-nvim"
     },
     "tiny-code-action.nvim": {
@@ -45,7 +45,7 @@
       "src": "https://github.com/rachartier/tiny-code-action.nvim"
     },
     "vim-matchup": {
-      "rev": "a2d618496223386844acb5a6763cfc3cc1357af1",
+      "rev": "055881643e1b37038a572c883de7b1969716db77",
       "src": "https://github.com/andymass/vim-matchup"
     },
     "zig.vim": {

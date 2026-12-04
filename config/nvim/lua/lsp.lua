@@ -72,12 +72,19 @@ vim.api.nvim_create_autocmd('LspAttach', {
     km("n", "<leader>rr", function() vim.lsp.buf.references(nil, {
       on_list = function(items, title, context)
         vim.fn.setqflist({}, ' ', items)
-        local l = vim.fn.getqflist()
+        l = vim.fn.getqflist()
         print(#l .. " references")
         local success, fzf = pcall(require, 'fzf-lua')
         if success == true then
           fzf.quickfix()
         end
+      end,
+    }) end, opts)
+    km("n", "<leader>RR", function() vim.lsp.buf.references(nil, {
+      on_list = function(items, title, context)
+        vim.fn.setqflist({}, ' ', items)
+        l = vim.fn.getqflist()
+        print(#l .. " references")
       end,
     }) end, opts)
 

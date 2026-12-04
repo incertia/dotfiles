@@ -72,3 +72,9 @@ vim.api.nvim_create_autocmd('FileType', {
     vim.wo.foldexpr = 'v:lua.vim.treesitter.foldexpr()'
   end,
 })
+
+local context = require('treesitter-context')
+context.setup({
+  multiline_threshold=8,
+  trim_scope = 'inner',
+})
