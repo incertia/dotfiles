@@ -12,7 +12,7 @@ vim.pack.add({
   -- 'https://github.com/nvim-treesitter/nvim-treesitter-context',
 
   -- matchup for better matching like quotes ""
-  --'https://github.com/andymass/vim-matchup',
+  'https://github.com/andymass/vim-matchup',
 
   'https://github.com/rachartier/tiny-code-action.nvim',
 
