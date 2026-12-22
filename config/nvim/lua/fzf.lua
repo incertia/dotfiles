@@ -18,7 +18,7 @@ local ignore = {
   "*.egg-info", "*.dist-info", "*.py[cod]",
 
   -- zig
-  ".zig-cache", "zig-cache", "zig-out",
+  ".zig-cache", "zig-cache", "zig-out", "zig-pkg",
 
   -- rust
   "target", ".rustup",
