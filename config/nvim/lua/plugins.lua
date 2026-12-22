@@ -23,5 +23,5 @@ vim.pack.add({
 
   -- language support
   'https://github.com/Julian/lean.nvim',
-  -- 'https://github.com/ziglang/zig.vim',
+  'https://github.com/ziglang/zig.vim',
 })
