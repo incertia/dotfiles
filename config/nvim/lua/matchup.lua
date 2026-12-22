@@ -3,9 +3,9 @@ require('match-up').setup({
 --    stopline = 100,
 --    disabled = { 'markdown' },
 --  },
- matchparen = {
-   offscreen = {
-     scrolloff = 1,
-   },
- }
-, true)
+  matchparen = {
+    offscreen = {
+      scrolloff = 1,
+    },
+  },
+}, true)
